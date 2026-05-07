@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>DCoder | shoter Juego 2D - Descargalo Gratis ya</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description"
+        content="Descarga shoter, un innovador juego 2D  mientras te diviertes. Combate bugs, escribe código y conviértete .">
+    <meta name="keywords" content="juego 2D, descargar juego, game">
+    <meta name="author" content="DCoder Studios">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://DCoder-shoter.com">
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="shoter - Juego 2D de gerra">
+    <meta property="og:description" content="Descarga gratis shoter: juega, ya">
+    <meta property="og:image" content="https://i.imgur.com/5F2zqUO.png">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="shoter - Juego 2D de gerra">
+    <meta name="twitter:description" content="Descarga y juega shoter">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Orbitron:wght@400;500;600;700&display=swap"
+        rel=" stylesheet">
+    <link rel="stylesheet" href="formulariuo.css">
+    <link rel="stylesheet" href="wed.css">
+    <script src="web.js"></script>
+    <script src="formulario.js"></script>
+    <style>
+
+    </style>
+</head>
+
+<body>
+    <div class="cuadro"></div>
+    <div class="letras" id="letrasContainer">
+        <span class="letra">D</span><span class="letra">C</span><span class="letra">o</span>
+        <span class="letra">d</span><span class="letra">e</span><span class="letra">r</span>
+    </div>
+
+    <div class="fondo">
+        <div class="night"></div>
+        <div class="deep-space">
+            <div class="nebula nebula-1"></div>
+            <div class="nebula nebula-2"></div>
+            <div class="nebula nebula-3"></div>
+            <div class="galaxy"></div>
+            <div class="star-field" id="starField"></div>
+        </div>
+        <div class="shooting-stars">
+            <div class="shooting-star"></div>
+            <div class="shooting-star"></div>
+            <div class="shooting-star"></div>
+            <div class="shooting-star"></div>
+            <div class="shooting-star"></div>
+            <div class="shooting-star"></div>
+            <div class="shooting-star"></div>
+            <div class="shooting-star"></div>
+        </div>
+        <div class="fondo-gradiente"></div>
+        <div class="fondo-rejilla"></div>
+
+        <!-- CONTENIDO PRINCIPAL DE LA WEB (SE OCULTA CUANDO APARECE EL FORMULARIO) -->
+        <div class="contenido-principal-web">
+            <nav class="barra-navegacion">
+                <div class="logo">
+                    <img src="player.jpeg" alt="shoter logo"
+                        style="width: 40px; height: 40px; border-radius: 50%; object-fit: cover; margin-right: 10px;">
+                    <h1>shoter</h1>
+                </div>
+                <ul class="menu-enlaces">
+                    <li><a id="menu-inicio" class="active">Inicio</a></li>
+                    <li><a id="menu-descargar">Descargar</a></li>
+                    <li><a id="menu-contacto">Contacto</a></li>
+                    <li><button class="btn-nav-reg" id="btn-registro-nav">Registrarse</button></li>
+                </ul>
+            </nav>
+
+            <main class="contenedor-principal">
+                <!-- SECCION HERO -->
+                <section id="inicio" class="seccion-hero animacion-scroll">
+                    <h2 class="titulo-glowing">shoter</h2>
+                    <h3 class="subtitulo-gradient">DISPARA. SOBREVIVE. DOMINA.</h3>
+                    <p class="descripcion-hero">
+                        Shoter es un juego de disparos 2D ambientado en un mundo lluvioso y hostil.
+                        Enfréntate a enemigos implacables, supera desafíos y conviértete en la leyenda que este mundo
+                        necesita.
+                    </p>
+
+                    <div class="botones-hero">
+                        <button class="btn-cta-primary" id="btn-descarga-central">
+                            REGÍSTRATE PARA DESCARGAR <i class="fas fa-chevron-right"></i>
+                        </button>
+                        <button class="btn-cta-secondary">
+                            <i class="fas fa-play"></i> VER TRÁILER
+                        </button>
+                    </div>
+
+                    <p class="disclaimer-hero">
+                        <i class="fas fa-lock"></i> Debes registrarte para descargar el juego
+                    </p>
+                </section>
+
+                <!-- SECCION CARACTERISTICAS -->
+                <section class="seccion-features animacion-scroll">
+                    <div class="grid-features">
+                        <div class="card-feature feature-purple">
+                            <div class="icon-wrapper"><i class="fas fa-crosshairs"></i></div>
+                            <div class="text-wrapper">
+                                <h4>ACCIÓN 2D INTENSA</h4>
+                                <p>Disparos fluidos, enemigos desafiantes y combates trepidantes en 2D.</p>
+                            </div>
+                        </div>
+                        <div class="card-feature feature-blue">
+                            <div class="icon-wrapper"><i class="fas fa-cloud-showers-heavy"></i></div>
+                            <div class="text-wrapper">
+                                <h4>AMBIENTE LLUVIOSO</h4>
+                                <p>Explora niveles oscuros y atmosféricos bajo la lluvia constante.</p>
+                            </div>
+                        </div>
+                        <div class="card-feature feature-green">
+                            <div class="icon-wrapper"><i class="fas fa-gun"></i></div>
+                            <div class="text-wrapper">
+                                <h4>ARMAS Y MEJORAS</h4>
+                                <p>Desbloquea armas, mejora tu equipo y adapta tu estilo de juego.</p>
+                            </div>
+                        </div>
+                        <div class="card-feature feature-red">
+                            <div class="icon-wrapper"><i class="fas fa-skull"></i></div>
+                            <div class="text-wrapper">
+                                <h4>JEFES Y DESAFÍOS</h4>
+                                <p>Enfréntate a jefes épicos y supera desafíos cada vez más difíciles.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- SECCION VISTA PREVIA -->
+                <section class="seccion-preview animacion-scroll">
+                    <div class="divider-preview">
+                        <span>VISTA PREVIA</span>
+                    </div>
+                    <div class="grid-preview">
+                        <div class="card-preview"><img src="./img1.png" alt="Preview 1"></div>
+                        <div class="card-preview"><img src="./img2.png" alt="Preview 2"></div>
+                        <div class="card-preview"><img src="./img3.png" alt="Preview 3"></div>
+                    </div>
+                </section>
+            </main>
+
+            <footer class="footer-redes">
+                <div class="botones-redes">
+                    <a href="https://www.tiktok.com/@dcoder.1?_r=1&_d=f182bciih97m41&sec_uid=MS4wLjABAAAA9qb6iJZIv83chFFR8gW2lR0h0HOK7URVFhG_w8OuG7Sz1MNJyT0LkHl1rbndAYb3&share_author_id=7505869197013697541&sharer_language=es&source=h5_m&u_code=ekbe3h8570aj76&timestamp=1778119336&user_id=7505869197013697541&sec_user_id=MS4wLjABAAAA9qb6iJZIv83chFFR8gW2lR0h0HOK7URVFhG_w8OuG7Sz1MNJyT0LkHl1rbndAYb3&item_author_type=1&utm_source=copy&utm_campaign=client_share&utm_medium=android&share_iid=7635811796687439636&share_link_id=bcec0bda-f9a8-42c2-a7e1-73c617118725&share_app_id=1233&ugbiz_name=ACCOUNT&ug_btm=b8727%2Cb7360&social_share_type=5&enable_checksum=1"
+                        target="_blank" class="btn-red"><i class="fab fa-tiktok"></i></a>
+                    <a href="https://wa.me/50557399319" target="_blank" class="btn-red"><i
+                            class="fab fa-whatsapp"></i></a>
+                </div>
+                <p>&copy; 2026 DCoder - Juego 2D Oficial - este juego esta en desarrollo se abisara cuando este la
+                    proxima vercion</p>
+            </footer>
+        </div>
+    </div>
+
+    <!-- FORMULARIO EMERGENTE (APARECE AL HACER CLICK EN MENÚ O BOTONES) -->
+    <div id="formularioEmergente" class="formulario-overlay">
+
+        <div class="container" id="container">
+            <div class="form-container sign-up">
+                <form action="signup.php" method="POST" id="formRegistroRapido">
+                    <h1 class="glow-text">Crear Cuenta</h1>
+                    <div class="social-icons">
+                        <a href="#" class="icon"><i class='bx bxl-facebook'></i></a>
+                        <a href="#" class="icon"><i class='bx bxl-google'></i></a>
+                        <a href="#" class="icon"><i class='bx bxl-linkedin'></i></a>
+                        <a href="#" class="icon"><i class='bx bxl-github'></i></a>
+                    </div>
+                    <span class="glow-text">o usa tu email para registrarte</span>
+                    <input type="text" name="nombre" id="regNombre" placeholder="Nombre" required>
+                    <input type="email" name="email" id="regEmail" placeholder="Email" required>
+                    <input type="password" name="password" id="regPass" placeholder="Contraseña" required>
+                    <button type="submit">Registrarse</button>
+                </form>
+            </div>
+
+            <div class="form-container sign-in">
+                <form action="login.php" method="POST">
+                    <h1 class="glow-text">Iniciar Sesión</h1>
+                    <div class="social-icons">
+                        <a href="#" class="icon"><i class='bx bxl-facebook'></i></a>
+                        <a href="#" class="icon"><i class='bx bxl-google'></i></a>
+                        <a href="#" class="icon"><i class='bx bxl-linkedin'></i></a>
+                        <a href="#" class="icon"><i class='bx bxl-github'></i></a>
+                    </div>
+                    <span class="glow-text">o usa tu email y contraseña</span>
+                    <input type="email" name="email" placeholder="Email" required>
+                    <input type="password" name="password" placeholder="Contraseña" required>
+                    <a href="#" class="fp">¿Olvidaste tu contraseña?</a>
+                    <button type="submit">Iniciar Sesión</button>
+                </form>
+            </div>
+
+            <div class="toggle-container">
+                <div class="toggle">
+                    <div class="toggle-panel toggle-left">
+                        <h1>¡Bienvenido de nuevo!</h1>
+                        <p>Ingresa tus datos personales para usar todas las funciones del sitio</p>
+                        <button class="hidden" id="login">Iniciar Sesión</button>
+                    </div>
+                    <div class="toggle-panel toggle-right">
+                        <h1>¡Hola, amigo!</h1>
+                        <p>Regístrate con tus datos personales para usar todas las funciones del sitio</p>
+                        <button class="hidden" id="register">Registrarse</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="mensajeFormRespuesta" style="margin-top: 12px;"></div>
+        <button id="cerrarFormBtn" class="cerrar-form-btn"
+            style="position: absolute; top: 20px; right: 20px; font-size: 2rem; color: black; background: none; border: none; cursor: pointer;">&times;</button>
+    </div>
+
+</body>
+
+</html>
